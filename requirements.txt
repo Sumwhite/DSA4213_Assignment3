@@ -1,0 +1,8 @@
+﻿torch
+transformers
+datasets
+peft
+scikit-learn
+numpy
+matplotlib
+seaborn

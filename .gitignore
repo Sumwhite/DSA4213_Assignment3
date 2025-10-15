@@ -1,0 +1,17 @@
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+myenv/
+
+# macOS
+.DS_Store
+
+# Experiment Artifacts
+results/
+training_log.txt
